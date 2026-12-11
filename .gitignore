@@ -1,0 +1,21 @@
+# OAuth credentials & token cache
+client_secret*.json
+token.json
+credentials.json
+*.pem
+*.key
+
+# Local environment variables
+.env
+.env.local
+
+# Virtual environments & Python artifacts
+.venv/
+__pycache__/
+*.parquet
+# Downloaded TCX and staged Parquet (GPS data)
+data/
+
+# Front end
+node_modules/
+web/dist/
